@@ -4,7 +4,7 @@ void main()
 	int a = 10;
 	printf("%d\n", a);
 	FILE *a; 
-	a=fopen("breeze.txt","w")
+	a=fopen("breeze.txt","w");
 	if(a == NULL) 
 	{ 
 		printf("file not create"); 
