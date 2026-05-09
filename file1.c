@@ -2,9 +2,12 @@
 
 int main()
 {
-    int a = 10;
-    int b = 20;
-    int c = a + b;
-    printf("Adding a and b: %d\n", c);
+    int a,b,c;
+    printf("Enter the A value : ");
+    scanf("%d",&a);
+    printf(" Enter the B value : ");
+    scanf("%d",&b);
+    c=a+b;
+    printf("Add :  %d",c);
     return 0;
 }
